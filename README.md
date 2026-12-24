@@ -56,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0045-jump-game-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0435-non-overlapping-intervals) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
