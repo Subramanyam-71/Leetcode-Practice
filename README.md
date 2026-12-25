@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -82,4 +83,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
