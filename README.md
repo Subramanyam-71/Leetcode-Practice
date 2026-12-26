@@ -15,10 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0435-non-overlapping-intervals) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -30,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -48,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
