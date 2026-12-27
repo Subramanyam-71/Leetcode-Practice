@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0678-valid-parenthesis-string) |
+| [3894-traffic-signal-color](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
