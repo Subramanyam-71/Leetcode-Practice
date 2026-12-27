@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0135-candy) |
 | [0169-majority-element](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0435-non-overlapping-intervals) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bit Manipulation
 |  |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0678-valid-parenthesis-string) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
