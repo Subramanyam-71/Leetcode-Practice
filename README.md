@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0169-majority-element) |
 | [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0678-valid-parenthesis-string](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0678-valid-parenthesis-string) |
 | [3894-traffic-signal-color](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -125,5 +127,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
