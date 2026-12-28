@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
