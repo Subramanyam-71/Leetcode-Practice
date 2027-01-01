@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0169-majority-element) |
+| [0424-longest-repeating-character-replacement](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0904-fruit-into-baskets) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3894-traffic-signal-color](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Subramanyam-71/Leetcode-Practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
